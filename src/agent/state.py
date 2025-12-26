@@ -1,4 +1,4 @@
-from typing import TypedDict, Annotated
+from typing import TypedDict, Annotated, Optional, Any
 import operator
 
 class AgentState(TypedDict):
@@ -10,3 +10,4 @@ class AgentState(TypedDict):
     final_answer: str
     excel_path: str
     table_schema: str
+    query_metrics: Optional[Any]  # Performance metrics dict

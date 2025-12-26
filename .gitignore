@@ -1,3 +1,6 @@
 .env
 __pycache__/
 venv/
+src\temp_donation_data.csv
+SQL_AGENT_UNIFIED_SUMMARY.md
+ARCHITECTURE.md
